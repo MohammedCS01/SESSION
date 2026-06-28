@@ -1,0 +1,6 @@
+{
+  "name": "Gold Sessions Clock",
+  "description": "ساعة الجلسات العالمية لتداول الذهب XAUUSD في الوقت الفعلي بتوقيت البصرة مع دعم كامل للغة العربية والوضع الليلي والنهاري وتخصيص الألوان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
